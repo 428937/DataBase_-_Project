@@ -1,6 +1,6 @@
 # DataBase_Project
 
-# Marmara Gift Sleigh (Marmara Hediye Kızağı)
+# Marmara Gift Sleigh 
 
 An enterprise-grade relational database platform for structured secret gift exchanges, hierarchical preference matching, anonymized chat, and verified physical handoffs.
 
