@@ -2,7 +2,7 @@
 
 # Marmara Gift Sleigh 
 
-An enterprise-grade relational database platform for structured secret gift exchanges, hierarchical preference matching, anonymized chat, and verified physical handoffs.
+A relational database platform for structured secret gift exchanges, hierarchical preference matching, anonymized chat, and verified physical handoffs.
 
 ## Overview
 
